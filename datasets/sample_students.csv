@@ -1,0 +1,27 @@
+Student ID,Student Name,Email,Age,Class,Section,Marks,Gender,Phone,Remarks
+001,  ali  raza , ALI@EXAMPLE.COM ,12,8,a,88,m,0300-1234567,top performer
+002,Sara Khan,sara@example,14,8,B,120,F,0300 1112222,missing domain in email
+003,MR. JOHN O'BRIEN,john.obrien@example.com,15,9,b,78,male,0321-7654321,
+004,mcdonald,ronald@example.com,ten,9,C,65,M,,
+005,Ayesha  Noor,ayesha.noor@example.com,13,8,A,91,female,0333-9876543,
+002,Sara Khan,sara@example,14,8,B,120,F,0300 1112222,missing domain in email
+006,,blank.name@example.com,11,7,A,70,m,,name is missing
+007,Bilal Ahmed,bad-email,12,7,B,84,m,,
+008,Hina  Riaz,HINA.RIAZ@EXAMPLE.COM,150,10,A,76,F,,age far above range
+009,Usman Ali,usman.ali@example.com,-5,10,B,69,M,,age below range
+010,Fatima Zahra,fatima.zahra@example.com,16,10,C,-5,F,,marks below range
+011,Zainab Malik,zainab.malik@example.com,9,4,A,102,Female,,marks above range
+012,Ahmed Raza,ahmed.raza@example.com,14,9,B,88,male,,
+013,Ali Raza,ali.raza@example,13,8,a,79,M,,domain has no dot
+014,Sana Javed,sana javed@example.com,12,8,B,92,f,,space inside email
+015,Noor Fatima,noor.fatima@example.com,11,7,C,64,F,,
+016,  hassan  shah ,hassan.shah@example.com,15,9,c,73,m,,
+017,Mariam Khan,mariam.khan@example.com,12.5,8,A,81,Female,,fractional age
+018,Omar Farooq,omar.farooq@example.com,14,9,B,99,M,,
+019,Iqra Aslam,,10,6,A,87,F,,email is missing
+020,JOHN SMITH,john.smith@EXAMPLE.COM,13,8,b,77,male,,
+021,Adeel Butt,adeel.butt@example.com,17,11,C,58,M,,
+022,Sadia  Ilyas,sadia.ilyas@example.com,16,10,A,95,female,,
+023,Hamza Tariq,hamza.tariq@example,15,9,B,66,M,,
+024,  AYESHA  NOOR ,AYESHA.NOOR@EXAMPLE.COM,13,8,a,91,FEMALE,,near duplicate of row 5
+025,Tariq Mehmood,tariq.mehmood@example.com,18,12,C,60,m,0345-0000000,
