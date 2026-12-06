@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧹 Sahulat Data Clean App
 
 A complete, beginner-friendly **student data cleaning studio** built with Python, object-oriented programming, Pandas and Streamlit.
@@ -246,3 +247,6 @@ Quality-score weights (missing 25, duplicates 20, validation 25, formatting 20, 
 ## 📄 License
 
 Created as an educational project. Use and adapt it freely.
+=======
+# Sahulat_Student_Data_Clean
+>>>>>>> 6edb84351e39c53cc4e4130f11b5a714ff45e82b
